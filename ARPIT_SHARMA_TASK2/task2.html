@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Arpit Sharma — Portfolio</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: Arial, sans-serif; background:#0d0d0d; color:#fff; }
+
+    nav { display:flex; justify-content:space-between; align-items:center; padding:20px 60px; background:#111; position:sticky; top:0; z-index:99; }
+    nav h2 { color:#f5c518; font-size:1.3rem; }
+    nav a { color:#ccc; text-decoration:none; margin-left:24px; font-size:0.95rem; }
+    nav a:hover { color:#f5c518; }
+
+    .hero { display:flex; align-items:center; justify-content:space-between; padding:80px 60px; background:#111; gap:40px; }
+    .hero-text h3 { color:#f5c518; font-size:1rem; letter-spacing:2px; margin-bottom:12px; }
+    .hero-text h1 { font-size:3rem; line-height:1.15; margin-bottom:16px; }
+    .hero-text h1 span { color:#f5c518; }
+    .hero-text p { color:#aaa; max-width:420px; line-height:1.7; margin-bottom:28px; }
+    .hero-text a { background:#f5c518; color:#000; padding:12px 28px; border-radius:6px; text-decoration:none; font-weight:bold; }
+    .hero-img img { width:280px; height:320px; object-fit:cover; object-position:top; border-radius:12px; border:4px solid #f5c518; }
+
+    .stats { display:flex; justify-content:center; gap:60px; padding:40px 60px; background:#161616; text-align:center; border-top:1px solid #222; border-bottom:1px solid #222; }
+    .stats .num { font-size:2.4rem; font-weight:bold; color:#f5c518; }
+    .stats .label { font-size:0.85rem; color:#777; margin-top:4px; }
+
+    .skills { padding:70px 60px; background:#111; }
+    .skills h2, .projects h2, .contact-left h2 { font-size:1.8rem; margin-bottom:8px; }
+    .sub { text-align:center; color:#666; margin-bottom:40px; }
+    .skills h2 { text-align:center; }
+    .skill-row { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; }
+    .skill-card { background:#1a1a1a; border:1px solid #2a2a2a; border-radius:10px; padding:28px 22px; width:180px; text-align:center; }
+    .skill-card .icon { font-size:2rem; margin-bottom:10px; }
+    .skill-card h3 { font-size:0.95rem; }
+
+    .projects { padding:70px 60px; background:#0d0d0d; text-align:center; }
+    .proj-row { display:flex; gap:24px; justify-content:center; flex-wrap:wrap; margin-top:40px; }
+    .proj-card { background:#1a1a1a; border:1px solid #2a2a2a; border-radius:10px; width:260px; overflow:hidden; text-align:left; }
+    .proj-thumb { height:130px; display:flex; align-items:center; justify-content:center; font-size:2.5rem; }
+    .p1 { background:linear-gradient(135deg,#f5c518,#e67e22); }
+    .p2 { background:linear-gradient(135deg,#1abc9c,#2ecc71); }
+    .p3 { background:linear-gradient(135deg,#8e44ad,#3498db); }
+    .proj-info { padding:18px; }
+    .proj-info h3 { margin-bottom:6px; font-size:1rem; }
+    .proj-info p { font-size:0.82rem; color:#666; margin-bottom:10px; }
+    .tag { display:inline-block; background:#f5c518; color:#000; font-size:0.7rem; font-weight:bold; padding:2px 8px; border-radius:4px; }
+
+    .contact { padding:70px 60px; background:#111; display:flex; gap:60px; align-items:flex-start; flex-wrap:wrap; }
+    .contact-left h2 span { color:#f5c518; }
+    .contact-left p { color:#777; max-width:340px; line-height:1.7; margin:12px 0 24px; }
+    .contact-info { display:flex; flex-direction:column; gap:16px; margin-top:8px; }
+    .contact-info div { display:flex; align-items:center; gap:12px; }
+    .ic { background:#f5c518; color:#000; width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1rem; flex-shrink:0; }
+    .contact-info a { color:#aaa; text-decoration:none; font-size:0.9rem; }
+    .contact-info a:hover { color:#f5c518; }
+
+    footer { background:#0a0a0a; text-align:center; padding:24px; color:#444; font-size:0.85rem; border-top:1px solid #1a1a1a; }
+    footer span { color:#f5c518; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h2>Arpit.</h2>
+    <div>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h3>— HELLO, I'M</h3>
+      <h1>Arpit<br><span>Sharma.</span></h1>
+      <p>A passionate developer from Jaipur, Rajasthan. I build web apps, explore AI and work on cyber forensic tools.</p>
+      <a href="#contact">Hire Me →</a>
+    </div>
+    <div class="hero-img">
+      <img src="arpit.jpg" alt="Arpit Sharma"/>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div><div class="num">7+</div><div class="label">Skills</div></div>
+    <div><div class="num">3+</div><div class="label">Projects Built</div></div>
+    <div><div class="num">1+</div><div class="label">Years Experience</div></div>
+  </div>
+
+  <section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <p class="sub">Technologies I work with.</p>
+    <div class="skill-row">
+      <div class="skill-card"><div class="icon">🌐</div><h3>HTML</h3></div>
+      <div class="skill-card"><div class="icon">🎨</div><h3>CSS</h3></div>
+      <div class="skill-card"><div class="icon">⚡</div><h3>JavaScript</h3></div>
+      <div class="skill-card"><div class="icon">⚛️</div><h3>React</h3></div>
+      <div class="skill-card"><div class="icon">🟢</div><h3>Node.js</h3></div>
+      <div class="skill-card"><div class="icon">🤖</div><h3>Gen AI</h3></div>
+      <div class="skill-card"><div class="icon">🔍</div><h3>Cyber Forensics</h3></div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <p class="sub">Things I've built from scratch.</p>
+    <div class="proj-row">
+      <div class="proj-card">
+        <div class="proj-thumb p1">🔍</div>
+        <div class="proj-info"><h3>Cyber Forensic Evidence Detection</h3><p>A tool to detect and analyse digital forensic evidence.</p><span class="tag">Cyber · AI</span></div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-thumb p2">🤖</div>
+        <div class="proj-info"><h3>Gen AI App</h3><p>An AI-powered web application built with generative AI tools.</p><span class="tag">React · Node.js · AI</span></div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-thumb p3">🌐</div>
+        <div class="proj-info"><h3>Portfolio Website</h3><p>This personal portfolio built from scratch with HTML & CSS.</p><span class="tag">HTML · CSS · JS</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-left">
+      <h2>Let's <span>Connect.</span></h2>
+      <p>Have a project idea or just want to say hi? I'm always open to new opportunities.</p>
+    </div>
+    <div class="contact-info">
+      <div><div class="ic">📍</div><a href="#">Jaipur, Rajasthan, India</a></div>
+      <div><div class="ic">📧</div><a href="mailto:arpit001230@gmail.com">arpit001230@gmail.com</a></div>
+      <div><div class="ic">💼</div><a href="https://github.com/arpitSH03" target="_blank">github.com/arpitSH03</a></div>
+    </div>
+  </section>
+
+  <footer>
+    Built with ❤️ by <span>Arpit Sharma</span> · © 2026
+  </footer>
+
+</body>
+</html>
